@@ -1,0 +1,13 @@
+build/
+*.class
+*.dex
+*.apk
+*.idsig
+*.jks
+*.keystore
+*.pk8
+*.x509.pem
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
